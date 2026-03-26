@@ -11,7 +11,7 @@ This repository contains the backend service for a video-sharing platform, simil
   * **Secure Password Handling**: User passwords are never stored in plaintext. They are securely hashed using **bcrypt** before being saved to the database.
   * **Cloud Image Uploads**: Integrates with **Cloudinary** to handle all image uploads for user avatars and cover images, offloading file storage from the application server.
   * **Protected Routes**: Key API endpoints are protected using **JSON Web Tokens (JWT)**, ensuring only authenticated users can perform sensitive actions.
-  * **Structured API Responses**: The API uses a standardized response structure to send consistent and predictable data to the client, simplifying front-end development.
+  * **Structured API Responses**: The API uses a standardised response structure to send consistent and predictable data to the client, simplifying front-end development.
 
 ## 🛠️ Tech Stack
 
